@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traffic Tangle - Bubble Sort</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="game-container">
+        <header>
+            <h1>Traffic Tangle</h1>
+            <p>Sort the traffic! specialized for Bubble Sort.</p>
+            <p>The goal is to sort the cars in ascending order.</p>
+            <p>The cars are numbered from randomly generated numbers.</p>
+            <p>You can only swap adjacent cars.</p>
+            <p>The game ends when all cars are sorted in ascending order.</p>
+        </header>
+
+        <div class="road-container">
+            <div class="road-markings"></div>
+            <div id="traffic-lane" class="traffic-lane">
+                <!-- Cars will be injected here -->
+            </div>
+        </div>
+
+        <div class="controls">
+            <div class="status-panel">
+                <span id="move-count">Moves: 0</span>
+                <button id="reset-btn" class="btn">Reset Level</button>
+            </div>
+            <p class="instruction">Drag a car to an adjacent spot to swap.</p>
+        </div>
+    </div>
+
+    <div id="win-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Traffic Cleared!</h2>
+            <p>You sorted the cars perfectly.</p>
+            <button id="next-level-btn" class="btn primary">Next Level</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
